@@ -2,6 +2,10 @@
 
 # إدارة المخزون
 
+
+![مخطط آلية عمل Inventory Management](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [تحميل المشروع](https://github.com/shakaleita/Inventory-management/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Inventory-management/actions)
