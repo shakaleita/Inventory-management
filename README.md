@@ -1,5 +1,11 @@
 # Inventory Management
 
+<!-- DS9-discovery -->
+**Inventory management system in C# and .NET 10 — source code, local demo and automated tests.**
+
+Warehouse stock control, stock transfers, SKU balances and idempotent inventory transactions. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **Move stock between locations without losing a unit.**
 
