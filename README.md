@@ -1,5 +1,7 @@
 # Inventory Management
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Inventory management system in C# and .NET 10 — source code, local demo and automated tests.**
 
