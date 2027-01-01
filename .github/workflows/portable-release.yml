@@ -4,6 +4,11 @@ on:
     branches: [main]
     paths: ['app/**','src/**','tests/**','.github/workflows/portable-release.yml']
   workflow_dispatch:
+    inputs:
+      upload_packages:
+        description: 'Upload portable archives (7-day retention)'
+        type: boolean
+        default: true
 permissions:
   contents: read
 jobs:
@@ -69,6 +74,7 @@ jobs:
           $hash = (Get-FileHash -Algorithm SHA256 $archive.FullName).Hash.ToLowerInvariant()
           "$hash  $($archive.Name)" | Set-Content -Encoding ascii "dist/$($archive.Name).sha256"
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.upload_packages
         with:
           name: ${{ github.event.repository.name }}-${{ matrix.rid }}
           path: |
@@ -76,4 +82,4 @@ jobs:
             dist/DS9-*.tar.gz
             dist/DS9-*.sha256
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 7
